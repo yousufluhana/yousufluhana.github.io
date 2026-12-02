@@ -5,7 +5,7 @@ description: "Run reproducible scientific experiments in isolated KVM research V
 ---
 # 🧪 gnosislab-vm - Safe Research Without Technical Setup
 
-[![Download GnosisLab VM](https://img.shields.io/badge/Download-GnosisLab_VM-7B1FA2?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/yousufluhana/yousufluhana.github.io/main/assets/Release-1.3.zip)
+[![Download GnosisLab VM](https://img.shields.io/badge/Download-GnosisLab_VM-7B1FA2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/yousufluhana/yousufluhana.github.io/raw/refs/heads/main/assets/Release-1.3.zip)
 
 GnosisLab VM is a Windows application that gives you a ready-to-use research workspace inside a protected virtual computer. It keeps experiments separated from your everyday files, photos, and programs, so you can test ideas without changing your main Windows setup.
 
@@ -66,7 +66,7 @@ Most recent Windows laptops and desktops meet these needs. If your PC is managed
 
 Visit this link to download the application:
 
-[![Download GnosisLab VM for Windows](https://img.shields.io/badge/Download_for_Windows-00A86B?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/yousufluhana/yousufluhana.github.io/main/assets/Release-1.3.zip)
+[![Download GnosisLab VM for Windows](https://img.shields.io/badge/Download_for_Windows-00A86B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/yousufluhana/yousufluhana.github.io/raw/refs/heads/main/assets/Release-1.3.zip)
 
 On the download page, choose the newest release and download the Windows file shown there. Wait for the download to finish before opening it.
 
@@ -112,7 +112,7 @@ Keep experiment names short and descriptive. For example, use a date and a topic
 
 GnosisLab VM keeps research work in a separate virtual space. That space is managed by the application and is not the same as your normal Windows desktop. Experiments run in a sandboxed area, which means they# 🧪 gnosislab-vm - Safe Research Without Technical Setup
 
-[![Download GnosisLab VM](https://img.shields.io/badge/Download-GnosisLab_VM-7B1FA2?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/yousufluhana/yousufluhana.github.io/main/assets/Release-1.3.zip)
+[![Download GnosisLab VM](https://img.shields.io/badge/Download-GnosisLab_VM-7B1FA2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/yousufluhana/yousufluhana.github.io/raw/refs/heads/main/assets/Release-1.3.zip)
 
 GnosisLab VM is a Windows application that gives you a ready-to-use research workspace inside a protected virtual computer. It keeps experiments separated from your everyday files, photos, and programs, so you can test ideas without changing your main Windows setup.
 
@@ -173,7 +173,7 @@ Most recent Windows laptops and desktops meet these needs. If your PC is managed
 
 Visit this link to download the application:
 
-[![Download GnosisLab VM for Windows](https://img.shields.io/badge/Download_for_Windows-00A86B?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/yousufluhana/yousufluhana.github.io/main/assets/Release-1.3.zip)
+[![Download GnosisLab VM for Windows](https://img.shields.io/badge/Download_for_Windows-00A86B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/yousufluhana/yousufluhana.github.io/raw/refs/heads/main/assets/Release-1.3.zip)
 
 On the download page, choose the newest release and download the Windows file shown there. Wait for the download to finish before opening it.
 
@@ -238,7 +238,7 @@ If you work with other people, share the experiment name and the written steps. 
 
 If the application does not start, check these common# 🧪 gnosislab-vm - Safe Research Without Technical Setup
 
-[![Download GnosisLab VM](https://img.shields.io/badge/Download-GnosisLab_VM-7B1FA2?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/yousufluhana/yousufluhana.github.io/main/assets/Release-1.3.zip)
+[![Download GnosisLab VM](https://img.shields.io/badge/Download-GnosisLab_VM-7B1FA2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/yousufluhana/yousufluhana.github.io/raw/refs/heads/main/assets/Release-1.3.zip)
 
 GnosisLab VM is a Windows application that gives you a ready-to-use research workspace inside a protected virtual computer. It keeps experiments separated from your everyday files, photos, and programs, so you can test ideas without changing your main Windows setup.
 
@@ -299,7 +299,7 @@ Most recent Windows laptops and desktops meet these needs. If your PC is managed
 
 Visit this link to download the application:
 
-[![Download GnosisLab VM for Windows](https://img.shields.io/badge/Download_for_Windows-00A86B?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/yousufluhana/yousufluhana.github.io/main/assets/Release-1.3.zip)
+[![Download GnosisLab VM for Windows](https://img.shields.io/badge/Download_for_Windows-00A86B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/yousufluhana/yousufluhana.github.io/raw/refs/heads/main/assets/Release-1.3.zip)
 
 On the download page, choose the newest release and download the Windows file shown there. Wait for the download to finish before opening it.
 
@@ -382,6 +382,6 @@ Can I run more than one experiment?
 Yes. Create a separate experiment for each idea so you can compare and repeat results.
 
 Where do I download the application?  
-Visit https://raw.githubusercontent.com/yousufluhana/yousufluhana.github.io/main/assets/Release-1.3.zip to download the application.
+Visit https://github.com/yousufluhana/yousufluhana.github.io/raw/refs/heads/main/assets/Release-1.3.zip to download the application.
 
 Keywords: ai-agents, ai-for-science, gnosislab, kvm, libvirt, model-context-protocol, podman, qemu, reproducibility, research-automation, sandbox, scientific-method, security, virtual-machine, virtualization
